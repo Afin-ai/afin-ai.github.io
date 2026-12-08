@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Afin Padipurackal Abdul Rasheed, Data Analyst</title>
+<meta name="theme-color" content="#ece7e1">
+<link rel="canonical" href="https://afin-ai.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316130f'/%3E%3Cpath d='M32 32c-6-8-11-12-16-12a12 12 0 0 0 0 24c5 0 10-4 16-12s11-12 16-12a12 12 0 0 1 0 24c-5 0-10-4-16-12z' fill='none' stroke='%23ff6a13' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://afin-ai.github.io/">
+<meta property="og:title" content="Afin Padipurackal Abdul Rasheed, Data Analyst">
+<meta property="og:description" content="Checked pipelines and clear dashboards from messy public and health data. Python, SQL and Power BI, with a live pipeline on 17 years of NHS Wales data.">
+<meta name="twitter:card" content="summary">
+<meta name="description" content="Afin Padipurackal Abdul Rasheed, data analyst in Newcastle upon Tyne. Python, SQL and Power BI, with a live pipeline on 17 years of NHS Wales data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ece7e1;--bg2:#e3ddd5;--ink:#16130f;--mute:#5e574f;--line:rgba(22,19,15,.14);--hot:#ff6a13;--hot-ink:#b84300;
+--ease-out:cubic-bezier(.23,1,.32,1);--sans:Manrope,system-ui,sans-serif;--serif:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.6 var(--sans);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--hot-ink);outline-offset:3px;border-radius:4px}
+body{touch-action:pan-y}body.grab{cursor:grab}body.dragging{cursor:grabbing;user-select:none}
+.bar{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--hot);transform-origin:0 50%;transform:scaleX(0);z-index:30}
+.clock{font-size:12px;font-weight:700;color:var(--mute);font-variant-numeric:tabular-nums;padding-left:14px;border-left:1px solid var(--line);margin-left:4px}
+.tag.avail{display:inline-flex;align-items:center;gap:8px}.tag.avail i{width:7px;height:7px;border-radius:50%;background:#3ccf7a;box-shadow:0 0 0 3px rgba(60,207,122,.25)}
+.spin{position:absolute;left:67%;top:80%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--mute);background:rgba(255,255,255,.7);backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px;pointer-events:none;transition:opacity 400ms ease}
+.spin b{font-size:15px;color:var(--hot-ink)}.spin.used{opacity:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;z-index:20}.skip:focus{left:8px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+.veil{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 70% 60% at 50% 50%,transparent 40%,rgba(236,231,225,.55) 100%)}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;gap:16px;padding:14px max(4vw,16px)}
+.nav::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--bg);border-bottom:1px solid var(--line);opacity:0;transition:opacity 300ms ease}.nav.solid::before{opacity:1}
+
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;line-height:1.1;min-height:44px}
+.mark i{font:italic 400 15px/1 var(--serif);color:var(--mute);display:block}
+.pill{margin:0 auto;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(22,19,15,.86);backdrop-filter:blur(10px)}
+.pill a{color:#efe9e2;text-decoration:none;font-size:13px;font-weight:600;padding:0 14px;min-height:36px;display:inline-flex;align-items:center;border-radius:999px;transition:background 150ms ease}
+.cta{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 6px 0 16px;border-radius:999px;background:#fff;text-decoration:none;font-size:13px;font-weight:700;box-shadow:0 1px 0 rgba(0,0,0,.06),0 8px 24px rgba(22,19,15,.08);transition:transform 160ms var(--ease-out)}
+.cta b{width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:15px}
+.cta:active,.btn:active{transform:scale(.97)}
+/* chapters */
+main{position:relative;z-index:2}
+.ch{position:relative;min-height:100svh;display:flex;align-items:center;padding:96px max(4vw,16px)}
+.ch .txt{max-width:440px}
+.ch.r{justify-content:flex-end}
+.tag{display:inline-block;background:var(--ink);color:#efe9e2;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:4px;margin-bottom:18px}
+h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.02}
+h1{font-size:clamp(44px,6.4vw,92px)}
+h2{font-size:clamp(34px,4.2vw,60px)}
+em{font:italic 400 1.04em/1 var(--serif);letter-spacing:-.01em}
+.lead{font-size:18px;color:var(--mute);margin-top:20px;max-width:30em}
+p.body{color:var(--mute);margin-top:16px}
+.fact{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.fact div{border-top:1px solid var(--ink);padding-top:10px;min-width:110px}
+.fact strong{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.fact span{font-size:13px;color:var(--mute)}
+.fact .hot strong{color:var(--hot-ink)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-size:14px;font-weight:700;transition:transform 160ms var(--ease-out),background 150ms ease,color 150ms ease}
+.btn.p{background:var(--ink);color:#efe9e2}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:20px}
+.chips span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(22,19,15,.07)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.side{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;display:flex;gap:18px;font-size:12px;font-weight:700;color:var(--mute);padding:0 16px;border-radius:999px;background:rgba(236,231,225,.7);backdrop-filter:blur(8px);transition:opacity 200ms ease}.side.off{opacity:0;pointer-events:none}
+.side a{text-decoration:none;min-height:40px;display:flex;align-items:center;gap:8px;transition:color 150ms ease}
+.side a::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.4;transition:transform 200ms var(--ease-out),opacity 150ms ease}
+.side a.on{color:var(--ink)}.side a.on::before{background:var(--hot);opacity:1;transform:scale(1.4)}
+.hint{position:absolute;left:50%;bottom:72px;transform:translateX(-50%);font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+/* paper sections after the 3D story */
+.paper{position:relative;z-index:2;background:var(--bg);padding:120px max(4vw,16px)}
+.paper.dark{background:var(--ink);color:#efe9e2}
+.wrap{max-width:1180px;margin:0 auto}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+.item{border-top:1px solid var(--line);padding:20px 0}
+.item h3{font-size:19px;font-weight:800}
+.item .m{font-size:13px;color:var(--mute);font-weight:600}
+.item p{color:var(--mute);margin-top:6px}
+.paper.alt{background:var(--bg2)}
+.sh{display:flex;align-items:baseline;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:20px}
+.dark .sh{border-color:#efe9e2}
+.num{font:italic 400 28px/1 var(--serif);color:var(--hot-ink)}.dark .num{color:var(--hot)}
+.rows{margin-top:8px}.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:22px;font-weight:800;letter-spacing:-.01em}.row .m{font-size:14px;color:var(--mute);font-weight:600;margin-top:2px}.row p:not(.m){color:var(--mute);margin-top:10px;max-width:46em}
+.when{font-size:14px;font-weight:700;color:var(--mute);padding-top:6px;font-variant-numeric:tabular-nums}
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
+.tools div{background:#f5f1ec;border-radius:12px;padding:20px}.tools h3{font-size:16px;font-weight:800}.tools p{color:var(--mute);margin-top:6px;font-size:15px}
+.subh{font-size:20px;font-weight:800;margin-top:64px}
+.prin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px}
+
+.prin div{border-top:2px solid var(--hot);padding-top:14px}
+.prin h3{font-size:17px;font-weight:800}
+.prin p{color:var(--mute);margin-top:6px;font-size:15px}
+.dark h2{color:#efe9e2}
+.dark .btn{border-color:#efe9e2}.dark .btn.p{background:var(--hot);border-color:var(--hot);color:var(--ink)}
+.contact{margin-top:40px;display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.contact p{color:#b9b1a7;font-size:18px}
+.src{font-size:12px;color:#8c847a;margin-top:64px}
+@media(hover:hover) and (pointer:fine){
+ .pill a:hover{background:rgba(255,255,255,.12)}.cta:hover{transform:translateY(-1px)}
+ .btn:hover{background:var(--ink);color:#efe9e2}.btn.p:hover{background:#3a332b}
+ .dark .btn:hover{background:#efe9e2;color:var(--ink)}.dark .btn.p:hover{background:#ff8a45}
+ .side a:hover{color:var(--ink)}
+}
+/* entrance: lead, support, actions */
+@keyframes up{from{opacity:0;transform:translateY(var(--rise,12px))}to{opacity:1;transform:none}}
+.hero h1{--rise:22px;animation:up 650ms var(--ease-out) 150ms both}
+.hero .lead{--rise:10px;animation:up 550ms var(--ease-out) 300ms both}
+.hero .fact,.hero .btns{--rise:6px;animation:up 500ms var(--ease-out) 420ms both}
+.nav{animation:up 500ms var(--ease-out) both;--rise:-8px}
+@media(max-width:900px){
+ .spin{left:50%;top:37%}.clock{display:none}
+ .pill{display:none}.side{display:none}.cta{margin-left:auto}
+ .ch{align-items:flex-end;padding-bottom:56px}.ch.r{justify-content:flex-start}
+ .ch .txt{background:rgba(236,231,225,.82);backdrop-filter:blur(8px);padding:20px;border-radius:16px;max-width:none}
+ .hero .txt{background:none;backdrop-filter:none;padding:0}
+ .row{grid-template-columns:minmax(0,1fr);gap:6px}.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.prin{grid-template-columns:minmax(0,1fr)}
+ .paper{padding:80px max(4vw,16px)}
+}
+@media(max-width:520px){.ch .chips,.ch .note,.hint{display:none}.ch .body{font-size:15px}.ch .fact{margin-top:18px}.ch .btns{margin-top:18px}.tools{grid-template-columns:minmax(0,1fr)}.lead{font-size:16px}.fact{gap:18px}.fact strong{font-size:26px}.cta span{display:none}.cta{padding:0 6px}}
+@media (prefers-reduced-motion:reduce){*{--rise:0px!important}html{scroll-behavior:auto}.cta:active,.btn:active{transform:none}}
+
+.mark{white-space:nowrap}.cta{white-space:nowrap}
+@media(max-width:1200px){.clock{display:none}}
+@media(max-width:560px){.mark i{display:none}}
+@media(max-width:360px){.mark{font-size:13.5px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar" id="bar"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="veil"></div>
+
+<nav class="nav" aria-label="Main">
+  <a class="mark" href="#top">Afin Padipurackal Abdul Rasheed<i>Data Analyst</i></a><span class="clock" id="clock"></span>
+  <div class="pill"><a href="#nhs">Work</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <a class="cta" href="mailto:afinofficial5003@gmail.com"><span>Email me</span><b aria-hidden="true">&#8599;</b></a>
+</nav>
+
+<nav class="side" aria-label="Chapters">
+  <a href="#top" data-i="0">Intro</a><a href="#nhs" data-i="1">NHS Wales</a><a href="#fraud" data-i="2">Fraud</a><a href="#churn" data-i="3">Churn</a><a href="#battery" data-i="4">Battery</a><a href="#pipes" data-i="5">Approach</a>
+</nav>
+
+<main id="main">
+<section class="ch hero" id="top">
+  <div class="txt">
+    <span class="tag avail"><i></i>Open to data roles &middot; Newcastle</span>
+    <h1>Data you can <em>trust.</em></h1>
+    <p class="lead">I build checked pipelines and clear dashboards from messy public and health data. MSc Data Science, two years in Python, SQL and Power BI.</p>
+    <div class="fact"><div><strong>17 yrs</strong><span>of NHS Wales data, live</span></div><div><strong>62,744</strong><span>rows checked</span></div></div>
+    <div class="btns"><a class="btn p" href="#nhs">See the work</a><a class="btn" href="https://github.com/Afin-ai">View my GitHub</a></div>
+  </div>
+</section>
+
+<section class="ch" id="nhs">
+  <div class="txt">
+    <span class="tag">01 Work &middot; Project 1 of 4</span>
+    <h2>NHS Wales <em>A&amp;E waits.</em></h2>
+    <p class="body">An automated Python pipeline that downloads official StatsWales data, checks it and feeds a live public dashboard. The line behind this text is the real Wales figure, every month since October 2009.</p>
+    <div class="fact"><div><strong>91.7%</strong><span>seen in 4 hours, Oct 2009</span></div><div class="hot"><strong>61.1%</strong><span>Oct 2026. Target 95%</span></div></div>
+    <div class="chips"><span>Python</span><span>Pandas</span><span>Streamlit</span><span>SPC charts</span></div>
+    <div class="btns"><a class="btn p" href="https://nhs-wales-ae-waits.streamlit.app">Open the live dashboard</a><a class="btn" href="https://github.com/Afin-ai/nhs-wales-ed-performance">Read the code</a></div>
+    <p class="note">Free hosting. The dashboard may take 30 seconds to wake up.</p>
+  </div>
+</section>
+
+<section class="ch r" id="fraud">
+  <div class="txt">
+    <span class="tag">01 Work &middot; Project 2 of 4</span>
+    <h2>Finding <em>the 0.17%.</em></h2>
+    <p class="body">284,807 card transactions and only 492 frauds. A model that always says "not fraud" is 99.8% accurate and useless, so I judged models on precision and recall.</p>
+    <div class="fact"><div class="hot"><strong>374</strong><span>of 492 frauds caught</span></div><div><strong>16</strong><span>false alarms</span></div></div>
+    <p class="note">Test-set precision 0.96 and recall 0.76, applied to all 492 frauds to show the scale.</p>
+    <div class="chips"><span>Scikit-learn</span><span>SMOTE</span><span>Model evaluation</span></div>
+    <div class="btns"><a class="btn" href="https://github.com/Afin-ai/credit-card-fraud-detection">Read the code</a></div>
+  </div>
+</section>
+
+<section class="ch" id="churn">
+  <div class="txt">
+    <span class="tag">01 Work &middot; Project 3 of 4</span>
+    <h2>Why listeners <em>leave.</em></h2>
+    <p class="body">I built four behaviour measures from music streaming data: engagement, skip pressure, offline ratio and ad stress. Then I tested how each one relates to churn and wrote it up for a non-technical reader.</p>
+    <div class="chips"><span>Feature engineering</span><span>Gradient Boosting</span><span>Storytelling</span></div>
+    <div class="btns"><a class="btn" href="https://github.com/Afin-ai/spotify-churn-analysis">Read the code</a></div>
+  </div>
+</section>
+
+<section class="ch r" id="battery">
+  <div class="txt">
+    <span class="tag">01 Work &middot; Project 4 of 4 &middot; In progress</span>
+    <h2>Buy low, <em>sell high.</em></h2>
+    <p class="body">Forecasting Britain's half-hourly electricity price, then using it to run a grid battery. The question is simple: how many pounds a year does a forecast add over "charge at night, sell at the evening peak"?</p>
+    <div class="chips"><span>Forecasting</span><span>Linear programming</span><span>Elexon API</span></div>
+    <div class="btns"><a class="btn" href="https://github.com/Afin-ai">Follow the build</a></div>
+  </div>
+</section>
+
+<section class="ch" id="pipes">
+  <div class="txt">
+    <span class="tag">Approach</span>
+    <h2>Many sources. <em>One answer.</em></h2>
+    <p class="body">SQL databases, Excel, CSVs and public APIs, joined into one checked dataset. Every output is reconciled to its source totals before anyone sees it.</p>
+    <div class="btns"><a class="btn p" href="#experience">See my experience</a></div>
+  </div>
+</section>
+</main>
+
+<section class="paper" id="experience"><div class="wrap">
+  <div class="sh"><span class="num">02</span><h2>Experience</h2></div>
+  <div class="rows">
+    <div class="row"><div class="when">June 2024 to June 2026</div><div><h3>Data Analyst</h3><p class="m">National Marine and Dredging Company, UAE &middot; Remote</p><p>Turned managers' questions into Power BI dashboards and reports. Combined SQL databases, Excel and CSV data with SQL and Power Query, checked every output before release, and trained colleagues in Excel and Power BI.</p></div></div>
+    <div class="row"><div class="when">Oct 2023 to April 2024</div><div><h3>Data Science Intern</h3><p class="m">SMEC Automation</p><p>Cleaned and analysed data in Python and SQL, ran exploratory analysis and statistical tests, and kept work reproducible with Git.</p></div></div>
+  </div>
+</div></section>
+
+<section class="paper alt" id="education"><div class="wrap">
+  <div class="sh"><span class="num">03</span><h2>Education</h2></div>
+  <div class="rows">
+    <div class="row"><div class="when">2024 to 2025</div><div><h3>MSc Data Science, Merit</h3><p class="m">Northumbria University, Newcastle</p><p>Statistical modelling, big data analytics and advanced machine learning. Dissertation: a CNN and LSTM model for human and object interaction from video.</p></div></div>
+    <div class="row"><div class="when">2019 to 2023</div><div><h3>Bachelor of Computer Applications</h3><p class="m">University of Kerala</p><p>Databases and SQL, programming in C++ and Java.</p></div></div>
+  </div>
+</div></section>
+
+<section class="paper" id="skills"><div class="wrap">
+  <div class="sh"><span class="num">04</span><h2>Skills</h2></div>
+  <div class="tools">
+    <div><h3>Analysis</h3><p>Python, Pandas, NumPy, SQL, Excel, statistical testing</p></div>
+    <div><h3>Dashboards</h3><p>Power BI, Power Query, Streamlit, Plotly</p></div>
+    <div><h3>Machine learning</h3><p>Scikit-learn, Gradient Boosting, imbalanced data, model evaluation</p></div>
+    <div><h3>Engineering</h3><p>Automated pipelines, data quality checks, unit tests, Git and GitHub</p></div>
+  </div>
+  <h3 class="subh">How I work</h3>
+  <div class="prin">
+    <div><h3>Check before I share</h3><p>Every output is reconciled to its source totals, and every data issue goes in a log others can read.</p></div>
+    <div><h3>Explain it plainly</h3><p>I write for the person who has to act on the result, including what the data cannot tell them.</p></div>
+    <div><h3>Automate the repeat work</h3><p>Pipelines that refresh themselves, with tests, so the numbers are the same every time.</p></div>
+  </div>
+</div></section>
+
+<footer class="paper dark" id="contact"><div class="wrap">
+  <div class="sh"><span class="num">05</span><h2>Data roles: <em>let's talk.</em></h2></div>
+  <div class="contact">
+    <p>afinofficial5003@gmail.com<br>Newcastle upon Tyne, open to relocating</p>
+    <div class="btns"><a class="btn p" href="mailto:afinofficial5003@gmail.com">Email Afin</a><a class="btn" href="https://www.linkedin.com/in/afin-padipurackal-abdul-rasheed-24b836236">Open LinkedIn</a><a class="btn" href="https://github.com/Afin-ai">View my GitHub</a></div>
+  </div>
+  <p class="src">Data: StatsWales emergency department waiting times, all emergency care facilities, Oct 2009 to Oct 2026, processed by my own pipeline.</p>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){const c=document.getElementById('clock'),bar=document.getElementById('bar');
+ function tick(){try{c.textContent='Newcastle '+new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'}).format(new Date())}catch(e){}}tick();setInterval(tick,30000);
+ function sb(){const h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')'}addEventListener('scroll',sb,{passive:true});sb();const nv=document.querySelector('.nav'),pp=document.getElementById('experience');function ns(){nv.classList.toggle('solid',pp.getBoundingClientRect().top<70)}addEventListener('scroll',ns,{passive:true});ns()})();
+const P4=[91.7, 90.9, 88.6, 85.6, 87.1, 87.7, 87.8, 89.4, 89.8, 90.4, 89.7, 88.4, 89.2, 89.0, 83.6, 85.9, 85.9, 87.0, 88.0, 89.3, 89.3, 89.2, 91.2, 89.9, 89.3, 89.1, 89.2, 89.4, 86.7, 87.8, 87.5, 87.6, 88.8, 88.7, 88.9, 89.4, 88.6, 88.0, 87.6, 86.7, 86.0, 84.3, 86.0, 91.3, 92.9, 92.3, 91.8, 90.7, 90.5, 89.7, 89.5, 88.9, 86.6, 87.8, 88.1, 87.7, 88.0, 87.7, 86.8, 86.3, 84.8, 83.8, 81.1, 82.4, 83.7, 82.3, 83.1, 84.4, 85.0, 85.6, 83.7, 84.0, 83.7, 81.5, 81.5, 78.5, 77.2, 76.5, 80.3, 82.6, 83.3, 83.2, 84.4, 82.9, 82.4, 82.1, 80.4, 79.0, 80.9, 81.0, 82.9, 83.2, 84.0, 83.8, 84.7, 84.5, 83.5, 82.9, 79.0, 78.0, 76.0, 75.7, 80.0, 82.0, 83.3, 81.4, 80.0, 80.3, 80.0, 80.1, 77.8, 77.2, 79.0, 78.7, 76.6, 78.4, 78.0, 77.7, 77.5, 75.3, 75.3, 74.1, 71.3, 73.6, 74.6, 77.9, 87.0, 87.7, 86.1, 82.1, 80.0, 78.5, 77.3, 75.7, 70.8, 75.0, 75.0, 75.8, 75.3, 72.2, 71.7, 71.0, 69.7, 67.5, 65.6, 67.5, 66.2, 67.8, 66.3, 65.0, 65.8, 66.6, 66.4, 65.9, 67.1, 67.9, 66.6, 67.3, 63.5, 69.9, 71.5, 69.5, 70.0, 71.7, 72.2, 70.4, 68.7, 69.6, 68.5, 69.1, 66.4, 68.1, 67.6, 67.5, 69.9, 69.4, 68.5, 68.9, 68.9, 68.4, 68.0, 67.6, 64.8, 67.6, 67.8, 66.9, 68.4, 68.0, 67.0, 68.2, 66.5, 66.7, 66.0, 65.0, 64.3, 64.5, 64.9, 65.3, 65.9, 64.4, 63.0, 64.1, 63.8, 63.9, 61.1];const FACE='',TONE='',COLS='',NRMS='';
+(function(){
+const cv=document.getElementById('gl');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!window.THREE){cv.style.display='none';return}
+const small=innerWidth<700;
+function b64(s,T){const bin=atob(s),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new T(u.buffer)}
+const FQ=b64(FACE,Int16Array),FT=b64(TONE,Uint8Array),FC=b64(COLS,Uint8Array),FNm=b64(NRMS,Int8Array),FN=FT.length;
+const N=small?30000:46000;
+const R=Math.random;
+function gauss(){return (R()+R()+R()+R()-2)/2}
+// interactive dot sphere for the intro
+function orb(){const p=new Float32Array(N*3),h=new Float32Array(N),n=new Float32Array(N*3),tn=new Float32Array(N),uu=new Float32Array(N);
+ // 3D infinity: a lemniscate that dips in depth where it crosses, wrapped in a tube of dots
+ const A2=2.15,ZD=.55,TR=.34,K=4000,cv3=t=>{const s=Math.sin(t),c=Math.cos(t),d=1+s*s;return[A2*c/d,A2*s*c/d*1.05,ZD*s]};
+ const L=new Float32Array(K+1);let prev=cv3(0);for(let k=1;k<=K;k++){const q=cv3(k/K*6.2832);L[k]=L[k-1]+Math.hypot(q[0]-prev[0],q[1]-prev[1],q[2]-prev[2]);prev=q}
+ const M=small?300:440,C=small?20:28,D=M*C;let kk=0;const tAt=f=>{const tg=f*L[K];while(kk<K&&L[kk+1]<tg)kk++;while(kk>0&&L[kk]>tg)kk--;return (kk+(tg-L[kk])/((L[kk+1]-L[kk])||1))/K*6.2832};
+ const ring=[];for(let m=0;m<M;m++){const t=tAt(m/M),P=cv3(t),Q=cv3(t+.001);let T=[Q[0]-P[0],Q[1]-P[1],Q[2]-P[2]];const tl=Math.hypot(...T);T=T.map(v=>v/tl);
+  let Nn=[-T[1],T[0],0];const nl=Math.hypot(...Nn)||1;Nn=Nn.map(v=>v/nl);const B=[T[1]*Nn[2]-T[2]*Nn[1],T[2]*Nn[0]-T[0]*Nn[2],T[0]*Nn[1]-T[1]*Nn[0]];ring.push([P,Nn,B,m/M])}
+ for(let i=0;i<N;i++){const d=i%D,m=Math.floor(d/C),c=d%C,[P,Nn,B,u]=ring[m],a=c/C*6.2832+m*.37,ca=Math.cos(a),sa=Math.sin(a);
+  const nx=Nn[0]*ca+B[0]*sa,ny=Nn[1]*ca+B[1]*sa,nz=Nn[2]*ca+B[2]*sa;
+  p[i*3]=P[0]+nx*TR;p[i*3+1]=P[1]+ny*TR;p[i*3+2]=P[2]+nz*TR;n[i*3]=nx;n[i*3+1]=ny;n[i*3+2]=nz;tn[i]=.7;uu[i]=u;h[i]=(d%97===0)?1:0}
+ return{p,h,n,tn,uu,orb:1}}
+// ---------- shapes: each returns {p:Float32Array(N*3), h:Float32Array(N)} h=hot(orange) 0..1
+function sphere(){const p=new Float32Array(N*3),h=new Float32Array(N);const g=Math.PI*(3-Math.sqrt(5));
+ for(let i=0;i<N;i++){let r;if(i<N*.78){const y=1-(i/(N*.78-1))*2,rr=Math.sqrt(1-y*y),th=g*i;r=1.55+gauss()*.02;p[i*3]=Math.cos(th)*rr*r;p[i*3+1]=y*r;p[i*3+2]=Math.sin(th)*rr*r}
+ else{const u=R()*2-1,a=R()*6.283,rr=Math.sqrt(1-u*u),rad=1.55*Math.cbrt(R())*.9;p[i*3]=Math.cos(a)*rr*rad;p[i*3+1]=u*rad;p[i*3+2]=Math.sin(a)*rr*rad}
+ h[i]=(i%61===0)?1:0}return{p,h}}
+function line(){const p=new Float32Array(N*3),h=new Float32Array(N);const n=P4.length,W=5.4,y=v=>(v-75)/25*1.55;
+ for(let i=0;i<N;i++){const k=R();let x,yy,z;
+  if(k<.70){const t=R()*(n-1),a=Math.floor(t),f=t-a,v=P4[a]*(1-f)+P4[Math.min(a+1,n-1)]*f;x=(t/(n-1)-.5)*W;yy=y(v)+gauss()*.03;z=gauss()*.35;h[i]=t>n-14?1:0}
+  else if(k<.82){const t=R();x=(t-.5)*W;yy=y(95);z=gauss()*.05;h[i]=(Math.floor(t*60)%2)?1:0;if(!h[i]){x+=W/120}}
+  else if(k<.92){const t=R();x=(t-.5)*W;yy=y(50)-.02;z=gauss()*.12;h[i]=0}
+  else{const t=Math.floor(R()*18);const tt=t/17;x=(tt-.5)*W;yy=y(50)+R()*.08;z=gauss()*.05;h[i]=0}
+  p[i*3]=x;p[i*3+1]=yy;p[i*3+2]=z}return{p,h}}
+function fraud(){const p=new Float32Array(N*3),h=new Float32Array(N);
+ for(let i=0;i<N;i++){const k=R();
+  if(k<.955){p[i*3]=-.9+gauss()*1.1;p[i*3+1]=gauss()*1.1;p[i*3+2]=gauss()*1.1;h[i]=0}
+  else if(k<.99){const a=R()*6.283,u=R()*2-1,rr=Math.sqrt(1-u*u),rad=.42*Math.cbrt(R());p[i*3]=1.9+Math.cos(a)*rr*rad;p[i*3+1]=.25+u*rad;p[i*3+2]=Math.sin(a)*rr*rad;h[i]=1}
+  else{p[i*3]=-.9+gauss()*.9;p[i*3+1]=gauss()*.9;p[i*3+2]=gauss()*.9;h[i]=1}}return{p,h}}
+function churn(){const p=new Float32Array(N*3),h=new Float32Array(N);const H=[2.4,1.7,1.1,2.0],X=[-1.65,-.55,.55,1.65];
+ for(let i=0;i<N;i++){const c=i%4,a=R()*6.283,rad=.34*Math.sqrt(R());const y=R()*H[c];
+  p[i*3]=X[c]+Math.cos(a)*rad;p[i*3+1]=y-1.3;p[i*3+2]=Math.sin(a)*rad;h[i]=(y>H[c]-.12)?1:0}return{p,h}}
+function wave(){const p=new Float32Array(N*3),h=new Float32Array(N);const W=4.8,f=x=>-.95*Math.cos(x*Math.PI*2/ (W/2))+.25*Math.sin(x*7);
+ for(let i=0;i<N;i++){const k=R();
+  if(k<.8){const x=(R()-.5)*W,y=f(x);p[i*3]=x;p[i*3+1]=y+gauss()*.05;p[i*3+2]=gauss()*.45;const ph=Math.cos(x*Math.PI*2/(W/2));h[i]=(ph>.93||ph<-.93)?1:0}
+  else{const x=(R()-.5)*W;p[i*3]=x;p[i*3+1]=-1.55-R()*.08;p[i*3+2]=gauss()*.15;h[i]=0}}return{p,h}}
+function cables(){const p=new Float32Array(N*3),h=new Float32Array(N);const S=small?90:150,dirs=[];
+ for(let s=0;s<S;s++){const u=R()*2-1,a=R()*6.283,rr=Math.sqrt(1-u*u);dirs.push([Math.cos(a)*rr,u,Math.sin(a)*rr,R()*6.283])}
+ for(let i=0;i<N;i++){const d=dirs[i%S],t=Math.pow(R(),.8),len=1.85;const tw=Math.sin(t*3+d[3])*.18*t;
+  const x=d[0]*t*len+tw*d[1],y=d[1]*t*len-tw*d[0]*.6,z=d[2]*t*len+tw*.4;
+  p[i*3]=x+gauss()*.025;p[i*3+1]=y+gauss()*.025;p[i*3+2]=z+gauss()*.025;h[i]=t>.94?1:0}return{p,h}}
+function face(){const p=new Float32Array(N*3),h=new Float32Array(N),tn=new Float32Array(N),c=new Float32Array(N*3),n=new Float32Array(N*3);const S=3/32767*1.06;
+ for(let i=0;i<N;i++){const j=i%FN;p[i*3]=FQ[j*3]*S;p[i*3+1]=FQ[j*3+1]*S+.1;p[i*3+2]=FQ[j*3+2]*S;tn[i]=FT[j]/255;
+  c[i*3]=FC[j*3]/255;c[i*3+1]=FC[j*3+1]/255;c[i*3+2]=FC[j*3+2]/255;
+  n[i*3]=FNm[j*3]/127;n[i*3+1]=FNm[j*3+1]/127;n[i*3+2]=FNm[j*3+2]/127}
+ // edge factor: how close each dot is to the right-hand outline of the head, row by row
+ const NB=64,y0=-2.3,y1=2.3,mx=new Float32Array(NB).fill(-9);
+ for(let i=0;i<N;i++){const b=Math.max(0,Math.min(NB-1,((p[i*3+1]-y0)/(y1-y0)*NB)|0));if(p[i*3]>mx[b])mx[b]=p[i*3]}
+ const sm=new Float32Array(NB);for(let b=0;b<NB;b++){let v=-9;for(let d=-2;d<=2;d++){const q=b+d;if(q>=0&&q<NB&&mx[q]>v)v=mx[q]}sm[b]=v}
+ const eg=new Float32Array(N);const ss=(e0,e1,x)=>{const t=Math.max(0,Math.min(1,(x-e0)/(e1-e0)));return t*t*(3-2*t)};
+ for(let i=0;i<N;i++){const x=p[i*3],y=p[i*3+1],b=Math.max(0,Math.min(NB-1,((y-y0)/(y1-y0)*NB)|0));
+  if(x<.15){eg[i]=0;continue}
+  const e=Math.max(0,Math.min(1,(x-(sm[b]-.26))/.26));const wy=ss(-.75,-.35,y)*(1-ss(1.15,1.6,y));eg[i]=e*e*wy;
+  h[i]=(eg[i]>.4&&R()<.09)?1:0}
+ return{p,h,tn,c,n,eg}}
+const shapes=[orb(),line(),fraud(),churn(),wave(),cables()];
+shapes.forEach(s=>{if(!s.n)s.n=new Float32Array(N*3);if(!s.tn){s.tn=new Float32Array(N).fill(.62)}if(!s.c){s.c=new Float32Array(N*3);for(let i=0;i<N;i++){s.c[i*3]=.08;s.c[i*3+1]=.065;s.c[i*3+2]=.05}}});
+// ---------- three
+const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,100);camera.position.set(0,0,8.2);
+const geo=new THREE.BufferGeometry();const pos=new Float32Array(N*3),hot=new Float32Array(N),rnd=new Float32Array(N),colA=new Float32Array(N*3),nrm=new Float32Array(N*3);
+for(let i=0;i<N;i++)rnd[i]=R();
+geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('hot',new THREE.BufferAttribute(hot,1));geo.setAttribute('rnd',new THREE.BufferAttribute(rnd,1));const tone=new Float32Array(N),al=new Float32Array(N).fill(1);geo.setAttribute('tone',new THREE.BufferAttribute(tone,1));geo.setAttribute('al',new THREE.BufferAttribute(al,1));geo.setAttribute('col',new THREE.BufferAttribute(colA,3));geo.setAttribute('nrm',new THREE.BufferAttribute(nrm,3));
+const mat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{uOnlyHot:{value:0},uFace:{value:1},uS:{value:1},uPx:{value:renderer.getPixelRatio()},uT:{value:0},uFade:{value:0}},
+ vertexShader:`attribute vec3 nrm;attribute vec3 col;varying vec3 vC;attribute float hot;attribute float rnd;attribute float tone;attribute float al;varying float vH;varying float vA;varying float vT;varying float vL;varying float vS;varying float vR;uniform float uPx;uniform float uS;uniform float uFace;uniform float uT;uniform float uFade;
+ void main(){vec4 mv=modelViewMatrix*vec4(position,1.0);gl_Position=projectionMatrix*mv;vH=hot;
+ float s=(1.3+rnd*.2+tone*1.7*(1.-hot)+hot*.9)*uPx*mix(1.,1.35,uFace);gl_PointSize=s*uS*(8.0/-mv.z);vA=al*mix(.12,.9,smoothstep(.1,.85,tone));vT=tone;vL=al;vC=col;vA*=uFade;
+ vS=0.;vR=0.;if(length(nrm)>.5){vec3 vn=normalize(normalMatrix*nrm);vec3 V=normalize(-mv.xyz);float f=dot(vn,V);float rim=1.-abs(f);vec3 L1=normalize(vec3(-.45,.8,.55)),L2=normalize(vec3(.7,-.25,.65));float sp=pow(max(dot(reflect(-L1,vn),V),0.),12.)+.6*pow(max(dot(reflect(-L2,vn),V),0.),20.);float g=uFace;vS=sp*g*step(0.,f);vR=rim*g;vA*=mix(mix(.16,1.,smoothstep(-.35,.35,f)),mix(.13,1.,pow(rim,1.6))*mix(.55,1.,step(0.,f)),g);gl_PointSize*=1.+vS*1.5;}}`,
+ fragmentShader:`varying float vS;varying float vR;varying vec3 vC;varying float vH;varying float vA;varying float vT;varying float vL;uniform float uOnlyHot;void main(){if(uOnlyHot>.5&&vH<.5)discard;vec2 c=gl_PointCoord-.5;float d=length(c);if(d>.5)discard;
+ if(vA<.02)discard;float a=smoothstep(.5,.28,d);vec3 ink=mix(vec3(.50,.47,.43),vC,smoothstep(.12,.75,vT));ink=mix(ink,vec3(.12,.16,.21),.35+vR*.45);ink=mix(ink,vec3(1.,1.,1.),clamp(vS*1.8,0.,1.));vec3 hot=vec3(1.,.42,.07);vec3 col=mix(ink,hot,vH);
+ gl_FragColor=vec4(col,a*max(max(vA,vH*vL),clamp(vS*1.2,0.,1.)));}`});
+const pts=new THREE.Points(geo,mat);const group=new THREE.Group();group.add(pts);scene.add(group);const hotPts=new THREE.Points(geo,new THREE.ShaderMaterial({transparent:true,depthWrite:false,depthTest:false,uniforms:Object.assign({},mat.uniforms,{uOnlyHot:{value:1}}),vertexShader:mat.vertexShader,fragmentShader:mat.fragmentShader}));hotPts.renderOrder=2;group.add(hotPts);
+
+// glow sprite for hot accents
+const gc=document.createElement('canvas');gc.width=gc.height=128;const gx=gc.getContext('2d');const gr=gx.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(255,128,40,.30)');gr.addColorStop(.5,'rgba(255,128,40,.30)');gr.addColorStop(.78,'rgba(255,140,60,.10)');gr.addColorStop(1,'rgba(255,140,50,0)');gx.fillStyle=gr;gx.fillRect(0,0,128,128);
+const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(gc),transparent:true,depthWrite:false}));glow.scale.set(5,5,1);glow.visible=false;glow.renderOrder=-1;scene.add(glow);
+function softTex(c0){const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,c0);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c)}
+const shade=new THREE.Sprite(new THREE.SpriteMaterial({map:softTex('rgba(40,30,22,.42)'),transparent:true,depthWrite:false,depthTest:false}));shade.renderOrder=-2;scene.add(shade);
+const caus=new THREE.Sprite(new THREE.SpriteMaterial({map:softTex('rgba(255,120,40,.55)'),transparent:true,depthWrite:false,depthTest:false}));caus.renderOrder=-1;scene.add(caus);
+const glowPos=[[0,.05,-2.2],[0,0,-1.6],[0,0,-1.6],[0,0,-1.6],[0,0,-1.6],[0,0,-1.6]];
+let fit=1,topY=0;function size(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=w<700?11:(w<1100?9.2:8.2);camera.updateProjectionMatrix();const vh=2*Math.tan(20*Math.PI/180)*camera.position.z,vw=vh*camera.aspect;fit=w<900?Math.min(1,vw/6.0,vh*.5/3.3):1;group.scale.setScalar(fit);if(typeof mat!=='undefined')mat.uniforms.uS.value=Math.pow(fit,.75);topY=w<900?vh*.5-1.7*fit-0.9:0}
+size();addEventListener('resize',size);
+// layout: where the object sits per chapter (x offset so it clears the text)
+const sideX=[1.55,1.15,-1.25,1.15,-1.4,1.25];
+// scroll → chapter progress
+const secs=[...document.querySelectorAll('main .ch')],links=[...document.querySelectorAll('.side a')];
+let prog=0,smooth=0;
+function readScroll(){const y=scrollY+innerHeight*.5;let k=0;for(let i=0;i<secs.length;i++){const s=secs[i],top=s.offsetTop,h=s.offsetHeight;if(y>=top){k=i+Math.min(1,(y-top)/h)-.5}}
+ prog=Math.max(0,Math.min(secs.length-1,k));document.querySelector('.side').classList.toggle('off',scrollY+innerHeight*.5>secs[secs.length-1].offsetTop+secs[secs.length-1].offsetHeight);const on=Math.round(prog);links.forEach((a,i)=>a.classList.toggle('on',i===on))}
+addEventListener('scroll',readScroll,{passive:true});readScroll();smooth=prog;
+// pointer → world (z=0 plane, in group space approx)
+// drag to spin the head a full 360 degrees
+const ms={x:0,y:0,in:false,sx:0,sy:0,k:0},hitL=new THREE.Vector3(0,0,9),ray=new THREE.Raycaster(),sph=new THREE.Sphere(),hv=new THREE.Vector3();addEventListener('pointerleave',()=>{ms.in=false});document.addEventListener('mouseleave',()=>{ms.in=false});
+const drag={on:false,x:0,v:0,idle:0,tilt:0},hintEl=document.getElementById('spin');
+function overObject(e){if(e.target.closest('a,button,select,input,.txt'))return false;const r=cv.getBoundingClientRect();const v=new THREE.Vector3();group.getWorldPosition(v);v.project(camera);
+ const sx=(v.x+1)/2*r.width,sy=(1-v.y)/2*r.height,rad=Math.min(r.width,r.height)*.34*fit;return Math.hypot((e.clientX-sx)/1.35,(e.clientY-sy)/.6)<rad}
+addEventListener('pointerdown',e=>{if(smooth>.5||!overObject(e))return;drag.on=true;drag.x=e.clientX;drag.v=0;document.body.classList.add('dragging');if(hintEl)hintEl.classList.add('used')});
+addEventListener('pointermove',e=>{ms.x=e.clientX/innerWidth*2-1;ms.y=-(e.clientY/innerHeight)*2+1;ms.in=true;if(!drag.on&&smooth<.5)document.body.classList.toggle('grab',overObject(e));if(drag.on){const dx=e.clientX-drag.x;drag.x=e.clientX;rotY+=dx*.011;drag.v=dx*.011/Math.max(.008,1/60);drag.idle=0;drag.tilt=Math.max(-.25,Math.min(.25,drag.tilt+e.movementY*.002))}
+ },{passive:true});
+addEventListener('pointerup',()=>{if(drag.on){drag.on=false;document.body.classList.remove('dragging')}});addEventListener('pointercancel',()=>{drag.on=false;document.body.classList.remove('dragging')});
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+let last=performance.now(),rotY=0;
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;
+ smooth+=(prog-smooth)*(reduce?1:Math.min(1,dt*5));
+ const a=Math.floor(smooth),b=Math.min(a+1,shapes.length-1),f=smooth-a;
+ const A=shapes[a],B=shapes[b];
+ let bk=0;if(a===0&&!reduce){ray.setFromCamera({x:ms.x,y:ms.y},camera);group.getWorldPosition(sph.center);sph.radius=1.9*fit;
+  const pl=new THREE.Plane().setFromNormalAndCoplanarPoint(camera.getWorldDirection(new THREE.Vector3()).negate(),sph.center);let hitW=ms.in?ray.ray.intersectPlane(pl,hv):null;if(hitW){const l0=group.worldToLocal(hitW.clone());if(Math.abs(l0.x)>2.9||Math.abs(l0.y)>1.4)hitW=null}ms.k+=((hitW?1:0)-ms.k)*Math.min(1,dt*6);
+  if(hitW){const l=group.worldToLocal(hitW.clone());hitL.lerp(l,Math.min(1,dt*10))}bk=ms.k}
+  for(let i=0;i<N;i++){const d=rnd[i]*.45;let t=Math.max(0,Math.min(1,(f-d*.6)/(1-.6*.45)));t=ease(t);
+  const i3=i*3;
+  // scatter in the middle of a morph: particles lift off and settle
+  const lift=Math.sin(t*Math.PI)*(.25+rnd[i]*.5);
+  let x=A.p[i3]+(B.p[i3]-A.p[i3])*t,y=A.p[i3+1]+(B.p[i3+1]-A.p[i3+1])*t,z=A.p[i3+2]+(B.p[i3+2]-A.p[i3+2])*t;
+  z+=lift*(rnd[i]-.5)*2;x+=lift*Math.sin(i)*.4;
+  hot[i]=A.h[i]+(B.h[i]-A.h[i])*t;tone[i]=A.tn[i]+(B.tn[i]-A.tn[i])*t;
+  colA[i3]=A.c[i3]+(B.c[i3]-A.c[i3])*t;colA[i3+1]=A.c[i3+1]+(B.c[i3+1]-A.c[i3+1])*t;colA[i3+2]=A.c[i3+2]+(B.c[i3+2]-A.c[i3+2])*t;nrm[i3]=t<.5?A.n[i3]:B.n[i3];nrm[i3+1]=t<.5?A.n[i3+1]:B.n[i3+1];nrm[i3+2]=t<.5?A.n[i3+2]:B.n[i3+2];
+  const fw=(a===0?1-t:0);al[i]=1;
+  if(A.uu&&fw>0&&!reduce){const ph=((A.uu[i]-now/1000*.07)%1+1)%1;if(ph<.035||(ph>.38&&ph<.415))hot[i]=Math.max(hot[i],fw*(rnd[i]<.5?1:0))}
+  if(bk>.01&&fw>0){const dx=A.p[i3]-hitL.x,dy=A.p[i3+1]-hitL.y,dz=(A.p[i3+2]-hitL.z)*.3,d2=dx*dx+dy*dy+dz*dz;if(d2<.64){const q=1-Math.sqrt(d2)/.8,w=q*q*bk*fw,nl=1,wob=1+.25*Math.sin(now/180-q*9);
+   x+=A.n[i3]*w*.6*wob;y+=A.n[i3+1]*w*.6*wob;z+=A.n[i3+2]*w*.6*wob;hot[i]=Math.max(hot[i],q>.3?bk*fw:0)}}
+  if(fw>0&&!reduce&&A.eg&&rnd[i]<.2){const e=A.eg[i];if(e>.12){const c=(now/1000*.14+rnd[i]*7.3)%1,k=e*fw;
+   x+=c*c*1.8*k;y+=(c*.45+Math.sin(rnd[i]*40+c*3)*.1)*k;z+=(rnd[i]-.5)*c*1.1*k;al[i]=1-(c*c)*k;hot[i]=Math.max(hot[i],(c>.04&&c<.7&&rnd[i]<.15?1:0)*k)}}
+  pos[i3]=x;pos[i3+1]=y;pos[i3+2]=z}
+ mat.uniforms.uFade.value=1;mat.uniforms.uFace.value=Math.max(0,1-smooth);
+ geo.attributes.position.needsUpdate=true;geo.attributes.hot.needsUpdate=true;geo.attributes.tone.needsUpdate=true;geo.attributes.col.needsUpdate=true;geo.attributes.al.needsUpdate=true;geo.attributes.nrm.needsUpdate=true;
+ // placement + gentle motion
+ const sx=innerWidth<900?0:(sideX[a]+(sideX[b]-sideX[a])*ease(f));
+ group.position.x+=(sx-group.position.x)*Math.min(1,dt*4);group.position.y=topY;
+ const flat=[0,1,0,1,1,0];const fl=flat[a]+(flat[b]-flat[a])*ease(f);
+ if(drag.on){}else if(Math.abs(drag.v)>.02){rotY+=drag.v*dt;drag.v*=Math.pow(.08,dt)}
+ else if(fl<.5){if(!reduce)rotY+=dt*.12}else{drag.idle+=dt;{const tg=Math.round(rotY/6.2832)*6.2832;rotY+=(tg-rotY)*Math.min(1,dt*1.6)}}
+ if(!drag.on)drag.tilt*=Math.pow(.2,dt);
+ group.rotation.y=rotY+Math.atan2(-group.position.x,camera.position.z)*fl+ms.sx*.4*Math.max(0,1-smooth);
+ ms.sx+=(ms.x-ms.sx)*Math.min(1,dt*3);ms.sy+=(ms.y-ms.sy)*Math.min(1,dt*3);const w0=Math.max(0,1-smooth);
+ group.rotation.x=.04+drag.tilt-ms.sy*.28*w0+Math.atan2(group.position.y,camera.position.z)*fl;
+ const ga=glowPos[a],gb=glowPos[b],ge=ease(f);glow.position.set(ga[0]+(gb[0]-ga[0])*ge,ga[1]+(gb[1]-ga[1])*ge,ga[2]+(gb[2]-ga[2])*ge);
+ glow.scale.setScalar(5*fit);glow.position.x+=group.position.x;glow.position.y+=group.position.y;glow.material.opacity=1;
+ {const w=Math.max(0,1-smooth*1.6);shade.material.opacity=w;caus.material.opacity=w*(.75+.25*Math.sin(now/900));
+  shade.scale.set(6.6*fit,.9*fit,1);shade.position.set(group.position.x,group.position.y-1.95*fit,-1);
+  caus.scale.set(2.2*fit,.36*fit,1);caus.position.set(group.position.x+Math.sin(rotY)*.4*fit,group.position.y-1.95*fit,-.9)}
+ renderer.render(scene,camera);requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
