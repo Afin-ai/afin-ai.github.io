@@ -129,6 +129,7 @@ p.body{color:var(--mute);margin-top:16px}
 @media(max-width:1200px){.clock{display:none}}
 @media(max-width:560px){.mark i{display:none}}
 @media(max-width:360px){.mark{font-size:13.5px}}
+@media(max-width:900px) and (orientation:landscape){.ch{align-items:center;padding-bottom:40px}.ch .txt{max-width:46%}.ch.r{justify-content:flex-end}.hero h1{font-size:40px}.hero .txt{max-width:46%}}
 </style>
 </head>
 <body>
@@ -350,7 +351,7 @@ function softTex(c0){const c=document.createElement('canvas');c.width=c.height=1
 const shade=new THREE.Sprite(new THREE.SpriteMaterial({map:softTex('rgba(40,30,22,.42)'),transparent:true,depthWrite:false,depthTest:false}));shade.renderOrder=-2;scene.add(shade);
 const caus=new THREE.Sprite(new THREE.SpriteMaterial({map:softTex('rgba(255,120,40,.55)'),transparent:true,depthWrite:false,depthTest:false}));caus.renderOrder=-1;scene.add(caus);
 const glowPos=[[0,.05,-2.2],[0,0,-1.6],[0,0,-1.6],[0,0,-1.6],[0,0,-1.6],[0,0,-1.6]];
-let fit=1,topY=0;function size(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=w<700?11:(w<1100?9.2:8.2);camera.updateProjectionMatrix();const vh=2*Math.tan(20*Math.PI/180)*camera.position.z,vw=vh*camera.aspect;fit=w<900?Math.min(1,vw/6.0,vh*.5/3.3):1;group.scale.setScalar(fit);if(typeof mat!=='undefined')mat.uniforms.uS.value=Math.pow(fit,.75);topY=w<900?vh*.5-1.7*fit-0.9:0}
+let fit=1,topY=0,landX=0;function size(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=w<700?11:(w<1100?9.2:8.2);camera.updateProjectionMatrix();const vh=2*Math.tan(20*Math.PI/180)*camera.position.z,vw=vh*camera.aspect;const land=w<900&&w>h;landX=land?vw*.27:0;fit=land?Math.min(1,vw*.42/5,vh*.7/2.4):(w<900?Math.min(1,vw/6.0,vh*.5/3.3):1);group.scale.setScalar(fit);if(typeof mat!=='undefined')mat.uniforms.uS.value=Math.pow(fit,.75);topY=w<900&&!land?vh*.5-1.7*fit-0.9:0}
 size();addEventListener('resize',size);
 // layout: where the object sits per chapter (x offset so it clears the text)
 const sideX=[1.55,1.15,-1.25,1.15,-1.4,1.25];
@@ -397,7 +398,7 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;
  mat.uniforms.uFade.value=1;mat.uniforms.uFace.value=Math.max(0,1-smooth);
  geo.attributes.position.needsUpdate=true;geo.attributes.hot.needsUpdate=true;geo.attributes.tone.needsUpdate=true;geo.attributes.col.needsUpdate=true;geo.attributes.al.needsUpdate=true;geo.attributes.nrm.needsUpdate=true;
  // placement + gentle motion
- const sx=innerWidth<900?0:(sideX[a]+(sideX[b]-sideX[a])*ease(f));
+ const sx=innerWidth<900?(Math.sign(sideX[a])+(Math.sign(sideX[b])-Math.sign(sideX[a]))*ease(f))*landX:(sideX[a]+(sideX[b]-sideX[a])*ease(f));
  group.position.x+=(sx-group.position.x)*Math.min(1,dt*4);group.position.y=topY;
  const flat=[0,1,0,1,1,0];const fl=flat[a]+(flat[b]-flat[a])*ease(f);
  if(drag.on){}else if(Math.abs(drag.v)>.02){rotY+=drag.v*dt;drag.v*=Math.pow(.08,dt)}
